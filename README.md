@@ -26,6 +26,12 @@
 
 <br/>
 
+<div align="center">
+  <img src="docs/readme/site.jpg" alt="Site d’Ethone Aim" width="860" />
+</div>
+
+<br/>
+
 ## À propos
 
 Dépôt de distribution officiel d'**Ethone Aim**, l'entraîneur de visée gratuit et 100 % hors ligne pour Windows.
@@ -34,6 +40,19 @@ Dépôt de distribution officiel d'**Ethone Aim**, l'entraîneur de visée gratu
 | :--- | :--- | :--- |
 | Site officiel | Présentation et téléchargement | [aim.ethone.dev](https://aim.ethone.dev) |
 | Releases GitHub | Binaires, installateurs et historique des versions | [Releases](https://github.com/Rub19/ethone-aim-releases/releases) |
+
+## Au programme
+
+- 78 modes d’entraînement
+- Sensibilité mesurée
+- Replay de chaque session
+- Hors ligne, sans compte, sans publicité
+
+## Installer
+
+Télécharge la [dernière version](https://github.com/Rub19/ethone-aim-releases/releases/latest) puis lance l’installateur.
+
+<br/>
 
 <!-- ░░ FOOTER ░░ -->
 <div align="center">

@@ -1,26 +1,26 @@
 <!-- ░░ HEADER ░░ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:38BDF8,100:0d1117&height=110&section=header" width="100%" />
+  <img src="docs/readme/wave-haut.svg" width="100%" />
 
   <h1>Ethone Aim — Releases</h1>
   <p><strong>Entraîneur de visée gratuit et hors ligne pour Windows</strong></p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1400&color=38BDF8&center=true&vCenter=true&width=460&lines=Aim+trainer+gratuit+et+hors+ligne;Optimise+pour+Windows+10+%26+11;Site+officiel+%3A+aim.ethone.dev" alt="Ethone Aim Releases" />
+  <img src="docs/readme/texte.svg" alt="Ethone Aim Releases" />
 
   <br/><br/>
 
   <p>
     <a href="https://aim.ethone.dev">
-      <img src="https://img.shields.io/badge/Site-aim.ethone.dev-0d1117?style=for-the-badge&logo=cloudflare&logoColor=38BDF8&labelColor=161b22" alt="Site" />
+      <img src="docs/readme/badge-1.svg" alt="Site" />
     </a>
     <a href="https://github.com/Rub19/ethone-aim-releases/releases/latest">
-      <img src="https://img.shields.io/badge/Télécharger-Dernière%20version-0d1117?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=161b22" alt="Releases" />
+      <img src="docs/readme/badge-2.svg" alt="Releases" />
     </a>
-    <img src="https://img.shields.io/badge/Windows-Hors%20ligne-0d1117?style=for-the-badge&logo=windows&logoColor=38BDF8&labelColor=161b22" alt="Windows" />
+    <img src="docs/readme/badge-3.svg" alt="Windows" />
   </p>
 
   <p>
-    <img src="https://skillicons.dev/icons?i=windows,cloudflare" alt="Stack" />
+    <img src="docs/readme/stack.svg" alt="Stack" />
   </p>
 </div>
 
@@ -57,5 +57,5 @@ Télécharge la [dernière version](https://github.com/Rub19/ethone-aim-releases
 <!-- ░░ FOOTER ░░ -->
 <div align="center">
   <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:38BDF8,100:0d1117&height=80&section=footer" width="100%" />
+  <img src="docs/readme/wave-bas.svg" width="100%" />
 </div>
